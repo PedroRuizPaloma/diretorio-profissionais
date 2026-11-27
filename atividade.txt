@@ -1,0 +1,9 @@
+A. Quais campos você precisou mudar em relação ao exemplo de publicações?
+R:Precisei substituir os campos das publicações pelos dados dos profissionais: name, username, email, phone e website.
+
+B. O que mudou na ficha quando você trocou o ID de 1 para 2?
+R:Mudaram as informações do profissional, como nome, usuário, e-mail, telefone e site, pois o ID 2 representa outra pessoa na API.
+
+C. Qual linha do seu código coloca o nome recebido dentro da página?
+A linha é:
+nome.textContent = profissional.name;
